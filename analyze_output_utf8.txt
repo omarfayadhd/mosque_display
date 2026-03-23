@@ -1,0 +1,128 @@
+﻿Analyzing 3 items...                                            
+
+   info - Classes should define instance members - lib\core\services\bluetooth_time_service.dart:7:1 - avoid_classes_with_only_static_members
+   info - Unnecessary use of double quotes - lib\core\services\bluetooth_time_service.dart:9:38 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\core\services\bluetooth_time_service.dart:11:45 - prefer_single_quotes
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:29:13 - omit_local_variable_types
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:33:14 - omit_local_variable_types
+   info - The variable 'r' should be final - lib\core\services\bluetooth_time_service.dart:33:25 - prefer_final_in_for_each
+  error - The named parameter 'license' is required, but there's no corresponding argument - lib\core\services\bluetooth_time_service.dart:43:30 - missing_required_argument
+   info - The value of the argument is redundant because it matches the default value - lib\core\services\bluetooth_time_service.dart:43:88 - avoid_redundant_argument_values
+   info - Local variables should be final - lib\core\services\bluetooth_time_service.dart:47:15 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:47:15 - omit_local_variable_types
+   info - The variable 's' should be final - lib\core\services\bluetooth_time_service.dart:49:24 - prefer_final_in_for_each
+   info - The variable 'c' should be final - lib\core\services\bluetooth_time_service.dart:58:26 - prefer_final_in_for_each
+   info - Local variables should be final - lib\core\services\bluetooth_time_service.dart:67:19 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:67:19 - omit_local_variable_types
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\bluetooth_time_service.dart:89:15 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\bluetooth_time_service.dart:93:17 - avoid_catches_without_on_clauses
+   info - Statement should be on a separate line - lib\core\services\bluetooth_time_service.dart:96:34 - always_put_control_body_on_new_line
+   info - Missing a required trailing comma - lib\core\services\bluetooth_time_service.dart:104:7 - require_trailing_commas
+   info - Missing a required trailing comma - lib\core\services\bluetooth_time_service.dart:110:7 - require_trailing_commas
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\bluetooth_time_service.dart:116:7 - avoid_catches_without_on_clauses
+   info - Local variables should be final - lib\core\services\bluetooth_time_service.dart:130:7 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:130:7 - omit_local_variable_types
+   info - Local variables should be final - lib\core\services\bluetooth_time_service.dart:131:7 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:131:7 - omit_local_variable_types
+   info - Local variables should be final - lib\core\services\bluetooth_time_service.dart:132:7 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:132:7 - omit_local_variable_types
+   info - Local variables should be final - lib\core\services\bluetooth_time_service.dart:133:7 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:133:7 - omit_local_variable_types
+   info - Local variables should be final - lib\core\services\bluetooth_time_service.dart:134:7 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:134:7 - omit_local_variable_types
+   info - Local variables should be final - lib\core\services\bluetooth_time_service.dart:135:7 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\services\bluetooth_time_service.dart:135:7 - omit_local_variable_types
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\bluetooth_time_service.dart:149:7 - avoid_catches_without_on_clauses
+   info - Sort directive sections alphabetically - lib\core\services\time_verification_service.dart:2:1 - directives_ordering
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\core\services\time_verification_service.dart:2:8 - unnecessary_import
+   info - Sort directive sections alphabetically - lib\core\services\time_verification_service.dart:5:1 - directives_ordering
+warning - Unused import: 'package:drift/drift.dart' - lib\core\services\time_verification_service.dart:5:8 - unused_import
+   info - Sort directive sections alphabetically - lib\core\services\time_verification_service.dart:9:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\core\services\time_verification_service.dart:10:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\core\services\time_verification_service.dart:11:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\core\services\time_verification_service.dart:12:1 - directives_ordering
+   info - Classes should define instance members - lib\core\services\time_verification_service.dart:14:1 - avoid_classes_with_only_static_members
+   info - Missing an 'await' for the 'Future' computed by this expression - lib\core\services\time_verification_service.dart:61:5 - unawaited_futures
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\time_verification_service.dart:103:7 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\time_verification_service.dart:130:7 - avoid_catches_without_on_clauses
+   info - Unnecessary use of a block function body - lib\core\services\time_verification_service.dart:157:83 - prefer_expression_function_bodies
+   info - Missing a newline at the end of the file - lib\core\services\time_verification_service.dart:159:4 - eol_at_end_of_file
+   info - Place 'dart:' imports before other imports - lib\features\display\screens\main_display_screen.dart:6:1 - directives_ordering
+warning - Unused import: '../../../core/constants/app_constants.dart' - lib\features\display\screens\main_display_screen.dart:7:8 - unused_import
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:11:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:13:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:15:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:16:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:18:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:19:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:20:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:21:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:22:1 - directives_ordering
+   info - The private field _tapCount could be 'final' - lib\features\display\screens\main_display_screen.dart:40:7 - prefer_final_fields
+warning - The value of the field '_tapCount' isn't used - lib\features\display\screens\main_display_screen.dart:40:7 - unused_field
+   info - Use 'late' for private members with a non-nullable type - lib\features\display\screens\main_display_screen.dart:41:13 - use_late_for_private_fields_and_variables
+warning - The value of the field '_lastTapTime' isn't used - lib\features\display\screens\main_display_screen.dart:41:13 - unused_field
+warning - The declaration '_handleTap' isn't referenced - lib\features\display\screens\main_display_screen.dart:64:8 - unused_element
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\display\screens\main_display_screen.dart:80:13 - use_decorated_box
+   info - Closure should be a tearoff - lib\features\display\screens\main_display_screen.dart:94:31 - unnecessary_lambdas
+   info - Closure should be a tearoff - lib\features\display\screens\main_display_screen.dart:95:34 - unnecessary_lambdas
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\screens\main_display_screen.dart:108:73 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\screens\main_display_screen.dart:124:43 - deprecated_member_use
+   info - Statement should be on a separate line - lib\features\display\screens\main_display_screen.dart:154:49 - always_put_control_body_on_new_line
+   info - Don't use 'BuildContext's across async gaps - lib\features\display\screens\main_display_screen.dart:164:58 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\display\screens\main_display_screen.dart:168:58 - use_build_context_synchronously
+   info - Statement should be on a separate line - lib\features\display\screens\main_display_screen.dart:195:49 - always_put_control_body_on_new_line
+   info - Don't use 'BuildContext's across async gaps - lib\features\display\screens\main_display_screen.dart:205:58 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\display\screens\main_display_screen.dart:209:58 - use_build_context_synchronously
+   info - Statement should be on a separate line - lib\features\display\screens\main_display_screen.dart:236:49 - always_put_control_body_on_new_line
+   info - Don't use 'BuildContext's across async gaps - lib\features\display\screens\main_display_screen.dart:246:58 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\display\screens\main_display_screen.dart:250:58 - use_build_context_synchronously
+   info - Statement should be on a separate line - lib\features\display\screens\main_display_screen.dart:277:49 - always_put_control_body_on_new_line
+   info - Don't use 'BuildContext's across async gaps - lib\features\display\screens\main_display_screen.dart:287:58 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\display\screens\main_display_screen.dart:291:58 - use_build_context_synchronously
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:410:29 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:413:19 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:431:19 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:435:28 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:451:19 - avoid_redundant_argument_values
+   info - Unnecessary use of a block function body - lib\features\display\screens\main_display_screen.dart:584:33 - prefer_expression_function_bodies
+   info - Unnecessary use of a block function body - lib\features\display\screens\main_display_screen.dart:605:43 - prefer_expression_function_bodies
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\screens\main_display_screen.dart:650:9 - sort_constructors_first
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\screens\main_display_screen.dart:665:9 - sort_constructors_first
+warning - A value for optional parameter 'key' isn't ever given - lib\features\display\screens\main_display_screen.dart:666:11 - unused_element_parameter
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:667:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:668:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:669:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:670:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:671:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:672:19 - always_put_required_named_parameters_first
+warning - The value of the local variable 'crossAxisAlignment' isn't used - lib\features\display\screens\main_display_screen.dart:677:24 - unused_local_variable
+   info - Invalid use of 'default' member in a switch - lib\features\display\screens\main_display_screen.dart:686:7 - no_default_cases
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\screens\main_display_screen.dart:749:9 - sort_constructors_first
+warning - A value for optional parameter 'key' isn't ever given - lib\features\display\screens\main_display_screen.dart:750:11 - unused_element_parameter
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:751:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:752:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:753:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:754:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:756:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:757:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:758:19 - always_put_required_named_parameters_first
+   info - Invalid use of 'default' member in a switch - lib\features\display\screens\main_display_screen.dart:775:7 - no_default_cases
+
+flutter : 108 issues found. 
+(ran in 2.3s)
+At line:1 char:1
++ flutter analyze lib/core/se
+rvices/bluetooth_time_service
+.dart lib/cor ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (108 iss  
+  ues found. (ran in 2.3s)   
+ :String) [], RemoteExcep    
+tion
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 

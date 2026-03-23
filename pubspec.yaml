@@ -1,0 +1,92 @@
+name: mosque_display
+description: A Flutter application for displaying Islamic prayer times on Android TV vertical displays in mosques.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  riverpod: ^2.6.1
+  flutter_riverpod: ^2.6.1
+
+  # Database (Offline Storage)
+  drift: ^2.14.0
+  sqlite3_flutter_libs: ^0.5.0
+  path_provider: ^2.1.0
+  path: ^1.8.3
+
+  # Prayer Time Calculation
+  adhan: ^2.0.0
+
+  # Date/Time
+  intl: ^0.20.2
+  hijri: ^3.0.0
+
+  # Utilities
+  timezone: ^0.10.1
+  geolocator: ^14.0.2
+  wakelock_plus: ^1.1.4
+
+  # UI
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+
+  # Kiosk Mode
+  android_intent_plus: ^6.0.0
+
+  # Background Services
+  workmanager: ^0.9.0+3
+  package_info_plus: ^8.0.0
+
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+  system_clock: ^3.0.0
+  connectivity_plus: ^7.0.0
+  network_info_plus: ^7.0.0
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  drift_dev: ^2.14.0
+  build_runner: ^2.4.0
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/images/
+    - assets/images/Icons/
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+    - family: Cinzel
+      fonts:
+        - asset: assets/fonts/Cinzel-Regular.ttf
+        - asset: assets/fonts/Cinzel-Bold.ttf
+          weight: 700
+    - family: ElmsSans
+      fonts:
+        - asset: assets/fonts/ElmsSans-Italic-VariableFont_wght.ttf
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: assets/fonts/NotoNaskhArabic-VariableFont_wght.ttf
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Montserrat-VariableFont_wght.ttf

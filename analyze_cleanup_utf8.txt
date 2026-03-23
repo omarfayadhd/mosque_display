@@ -1,0 +1,319 @@
+﻿Analyzing mosque_display...                                     
+
+warning - 'iterable_contains_unrelated_type' was removed in Dart '3.3.0' - analysis_options.yaml:16:5 - removed_lint
+warning - 'list_remove_unrelated_type' was removed in Dart '3.3.0' - analysis_options.yaml:17:5 - removed_lint
+warning - 'avoid_returning_null' was removed in Dart '3.3.0' - analysis_options.yaml:52:5 - removed_lint
+warning - 'avoid_returning_null_for_future' was removed in Dart '3.3.0' - analysis_options.yaml:53:5 - removed_lint
+warning - 'package_api_docs' was removed in Dart '3.7.0' - analysis_options.yaml:96:5 - removed_lint
+   info - Missing a required trailing comma - lib\core\constants\app_constants.dart:13:3 - require_trailing_commas
+   info - Missing a required trailing comma - lib\core\constants\app_constants.dart:22:3 - require_trailing_commas
+   info - Missing a required trailing comma - lib\core\constants\app_constants.dart:31:3 - require_trailing_commas
+   info - Missing a required trailing comma - lib\core\constants\app_constants.dart:40:3 - require_trailing_commas
+   info - Unnecessary use of a 'double' literal - lib\core\constants\app_constants.dart:47:40 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\core\constants\app_constants.dart:48:38 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\core\constants\app_constants.dart:49:38 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\core\constants\app_constants.dart:50:43 - prefer_int_literals
+   info - Classes should define instance members - lib\core\constants\prayer_methods.dart:3:1 - avoid_classes_with_only_static_members
+   info - Missing a required trailing comma - lib\core\constants\prayer_methods.dart:11:3 - require_trailing_commas
+   info - Missing a required trailing comma - lib\core\constants\prayer_methods.dart:20:3 - require_trailing_commas
+   info - Missing a required trailing comma - lib\core\constants\prayer_methods.dart:29:3 - require_trailing_commas
+   info - Sort directive sections alphabetically - lib\core\database\database.dart:4:1 - directives_ordering
+   info - Place 'dart:' imports before other imports - lib\core\database\database.dart:5:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\core\database\database.dart:6:1 - directives_ordering
+   info - Unnecessary use of a block function body - lib\core\database\database.dart:79:41 - prefer_expression_function_bodies
+   info - Unnecessary use of a block function body - lib\core\database\database.dart:88:76 - prefer_expression_function_bodies
+   info - Unnecessary use of a block function body - lib\core\database\database.dart:92:40 - prefer_expression_function_bodies
+   info - Unnecessary use of a block function body - lib\core\database\database.dart:96:68 - prefer_expression_function_bodies
+   info - Unnecessary use of a block function body - lib\core\database\database.dart:103:66 - prefer_expression_function_bodies
+   info - Closure should be a tearoff - lib\core\database\database.dart:113:17 - unnecessary_lambdas
+   info - Constructor declarations should be before non-constructor declarations - lib\core\models\verifiable_time.dart:8:3 - sort_constructors_first
+   info - Sort directive sections alphabetically - lib\core\services\boot_receiver.dart:8:1 - directives_ordering
+   info - Classes should define instance members - lib\core\services\boot_receiver.dart:10:1 - avoid_classes_with_only_static_members
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\boot_receiver.dart:20:9 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\boot_receiver.dart:28:9 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\boot_receiver.dart:42:9 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\boot_receiver.dart:46:7 - avoid_catches_without_on_clauses
+   info - Don't cast a nullable value to a non-nullable type - lib\core\services\boot_receiver.dart:109:27 - cast_nullable_to_non_nullable
+   info - Don't cast a nullable value to a non-nullable type - lib\core\services\boot_receiver.dart:110:36 - cast_nullable_to_non_nullable
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\boot_receiver.dart:132:7 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\boot_receiver.dart:144:11 - avoid_catches_without_on_clauses
+   info - Sort directive sections alphabetically - lib\core\services\midnight_scheduler.dart:4:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\core\services\midnight_scheduler.dart:5:1 - directives_ordering
+   info - Classes should define instance members - lib\core\services\midnight_scheduler.dart:7:1 - avoid_classes_with_only_static_members
+   info - 'isInDebugMode' is deprecated and shouldn't be used. Use WorkmanagerDebug handlers instead. This parameter has no effect - lib\core\services\midnight_scheduler.dart:12:56 - deprecated_member_use
+   info - The value of the argument is redundant because it matches the default value - lib\core\services\midnight_scheduler.dart:12:71 - avoid_redundant_argument_values
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\midnight_scheduler.dart:76:9 - avoid_catches_without_on_clauses
+   info - Classes should define instance members - lib\core\services\system_settings_service.dart:4:1 - avoid_classes_with_only_static_members
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\system_settings_service.dart:13:7 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\system_settings_service.dart:20:9 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\system_settings_service.dart:27:11 - avoid_catches_without_on_clauses
+   info - Classes should define instance members - lib\core\services\time_verification_service.dart:8:1 - avoid_classes_with_only_static_members
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\time_verification_service.dart:72:7 - avoid_catches_without_on_clauses
+   info - Unnecessary use of a block function body - lib\core\services\time_verification_service.dart:96:83 - prefer_expression_function_bodies
+   info - Classes should define instance members - lib\core\services\watchdog_service.dart:6:1 - avoid_classes_with_only_static_members
+   info - Statement should be on a separate line - lib\core\services\watchdog_service.dart:12:21 - always_put_control_body_on_new_line
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\watchdog_service.dart:44:7 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\watchdog_service.dart:65:7 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\services\watchdog_service.dart:84:7 - avoid_catches_without_on_clauses
+   info - Classes should define instance members - lib\core\utils\app_time.dart:6:1 - avoid_classes_with_only_static_members
+   info - Unnecessary type annotation on a local variable - lib\core\utils\app_time.dart:27:5 - omit_local_variable_types
+   info - Statement should be on a separate line - lib\core\utils\app_time.dart:57:32 - always_put_control_body_on_new_line
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\utils\app_time.dart:88:9 - avoid_catches_without_on_clauses
+   info - Classes should define instance members - lib\core\utils\hijri_calendar.dart:3:1 - avoid_classes_with_only_static_members
+   info - Unnecessary escape of ''' - lib\core\utils\hijri_calendar.dart:21:7 - avoid_escaping_inner_quotes
+   info - Unnecessary escape of ''' - lib\core\utils\hijri_calendar.dart:22:7 - avoid_escaping_inner_quotes
+   info - Unnecessary escape of ''' - lib\core\utils\hijri_calendar.dart:26:7 - avoid_escaping_inner_quotes
+   info - Unnecessary escape of ''' - lib\core\utils\hijri_calendar.dart:29:7 - avoid_escaping_inner_quotes
+   info - Unnecessary use of a block function body - lib\core\utils\hijri_calendar.dart:84:27 - prefer_expression_function_bodies
+   info - Statement should be on a separate line - lib\core\utils\hijri_calendar.dart:90:23 - always_put_control_body_on_new_line
+   info - Classes should define instance members - lib\core\utils\location_utils.dart:3:1 - avoid_classes_with_only_static_members
+   info - Local variables should be final - lib\core\utils\location_utils.dart:8:7 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\utils\location_utils.dart:8:7 - omit_local_variable_types
+   info - Unnecessary type annotation on a local variable - lib\core\utils\location_utils.dart:14:7 - omit_local_variable_types
+   info - Local variables should be final - lib\core\utils\location_utils.dart:27:7 - prefer_final_locals
+   info - Unnecessary type annotation on a local variable - lib\core\utils\location_utils.dart:27:7 - omit_local_variable_types
+   info - 'desiredAccuracy' is deprecated and shouldn't be used. use settings parameter with AndroidSettings, AppleSettings, WebSettings, or LocationSettings - lib\core\utils\location_utils.dart:28:9 - deprecated_member_use
+   info - 'timeLimit' is deprecated and shouldn't be used. use settings parameter with AndroidSettings, AppleSettings, WebSettings, or LocationSettings - lib\core\utils\location_utils.dart:29:9 - deprecated_member_use
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\utils\location_utils.dart:33:7 - avoid_catches_without_on_clauses
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\utils\location_utils.dart:44:7 - avoid_catches_without_on_clauses
+   info - Unnecessary use of a block function body - lib\core\utils\location_utils.dart:50:69 - prefer_expression_function_bodies
+   info - Missing a required trailing comma - lib\core\utils\location_utils.dart:59:3 - require_trailing_commas
+   info - Unnecessary use of a block function body - lib\core\utils\location_utils.dart:59:5 - prefer_expression_function_bodies
+   info - Sort directive sections alphabetically - lib\core\utils\prayer_calculator.dart:4:1 - directives_ordering
+   info - Classes should define instance members - lib\core\utils\prayer_calculator.dart:7:1 - avoid_classes_with_only_static_members
+   info - Unnecessary type annotation on a local variable - lib\core\utils\prayer_calculator.dart:39:10 - omit_local_variable_types
+   info - Unnecessary 'dynamic' type annotation - lib\core\utils\prayer_calculator.dart:69:5 - avoid_annotating_with_dynamic
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\utils\prayer_calculator.dart:108:7 - avoid_catches_without_on_clauses
+   info - Statement should be on a separate line - lib\core\utils\prayer_calculator.dart:117:32 - always_put_control_body_on_new_line
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\core\utils\prayer_calculator.dart:133:7 - avoid_catches_without_on_clauses
+   info - Unnecessary use of a block function body - lib\core\utils\prayer_calculator.dart:138:44 - prefer_expression_function_bodies
+   info - Statement should be on a separate line - lib\core\utils\prayer_calculator.dart:143:23 - always_put_control_body_on_new_line
+   info - Unnecessary use of double quotes - lib\core\utils\prayer_calculator.dart:143:30 - prefer_single_quotes
+   info - Classes should define instance members - lib\core\utils\time_utils.dart:4:1 - avoid_classes_with_only_static_members
+   info - The variable 'prayer' should be final - lib\core\utils\time_utils.dart:17:14 - prefer_final_in_for_each
+   info - Don't cast a nullable value to a non-nullable type - lib\core\utils\time_utils.dart:18:24 - cast_nullable_to_non_nullable
+   info - Don't cast a nullable value to a non-nullable type - lib\core\utils\time_utils.dart:20:17 - cast_nullable_to_non_nullable
+   info - Don't cast a nullable value to a non-nullable type - lib\core\utils\time_utils.dart:21:17 - cast_nullable_to_non_nullable
+   info - Unnecessary use of a block function body - lib\core\utils\time_utils.dart:46:64 - prefer_expression_function_bodies
+   info - Unnecessary use of a block function body - lib\core\utils\time_utils.dart:66:49 - prefer_expression_function_bodies
+   info - Constructor declarations should be before non-constructor declarations - lib\core\utils\time_utils.dart:96:3 - sort_constructors_first
+   info - Unnecessary use of a block function body - lib\core\utils\time_utils.dart:99:21 - prefer_expression_function_bodies
+   info - Sort directive sections alphabetically - lib\features\display\display_controller.dart:2:1 - directives_ordering
+   info - Place 'dart:' imports before other imports - lib\features\display\display_controller.dart:3:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\display_controller.dart:7:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\display_controller.dart:8:1 - directives_ordering
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\display_controller.dart:31:3 - sort_constructors_first
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\display_controller.dart:98:3 - sort_constructors_first
+   info - Statement should be on a separate line - lib\features\display\display_controller.dart:163:29 - always_put_control_body_on_new_line
+warning - The receiver can't be null, so the null-aware operator '?.' is unnecessary - lib\features\display\display_controller.dart:212:51 - invalid_null_aware_operator
+   info - The local variable '_getSetting' starts with an underscore - lib\features\display\display_controller.dart:215:21 - no_leading_underscores_for_local_identifiers
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\features\display\display_controller.dart:218:11 - avoid_catches_without_on_clauses
+   info - Missing a required trailing comma - lib\features\display\display_controller.dart:283:8 - require_trailing_commas
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\features\display\display_controller.dart:284:7 - avoid_catches_without_on_clauses
+   info - Place 'dart:' imports before other imports - lib\features\display\screens\main_display_screen.dart:6:1 - directives_ordering
+warning - Unused import: '../../../core/constants/app_constants.dart' - lib\features\display\screens\main_display_screen.dart:7:8 - unused_import
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:11:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:13:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:15:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:16:1 - directives_ordering
+warning - Duplicate import - lib\features\display\screens\main_display_screen.dart:18:8 - duplicate_import
+   info - Sort directive sections alphabetically - lib\features\display\screens\main_display_screen.dart:19:1 - directives_ordering
+   info - The private field _tapCount could be 'final' - lib\features\display\screens\main_display_screen.dart:37:7 - prefer_final_fields
+warning - The value of the field '_tapCount' isn't used - lib\features\display\screens\main_display_screen.dart:37:7 - unused_field
+   info - Use 'late' for private members with a non-nullable type - lib\features\display\screens\main_display_screen.dart:38:13 - use_late_for_private_fields_and_variables
+warning - The value of the field '_lastTapTime' isn't used - lib\features\display\screens\main_display_screen.dart:38:13 - unused_field
+warning - The declaration '_handleTap' isn't referenced - lib\features\display\screens\main_display_screen.dart:61:8 - unused_element
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\display\screens\main_display_screen.dart:77:13 - use_decorated_box
+   info - Closure should be a tearoff - lib\features\display\screens\main_display_screen.dart:91:31 - unnecessary_lambdas
+   info - Closure should be a tearoff - lib\features\display\screens\main_display_screen.dart:92:34 - unnecessary_lambdas
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\screens\main_display_screen.dart:105:73 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\screens\main_display_screen.dart:121:43 - deprecated_member_use
+   info - Statement should be on a separate line - lib\features\display\screens\main_display_screen.dart:162:53 - always_put_control_body_on_new_line
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\display\screens\main_display_screen.dart:164:60 - use_build_context_synchronously
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:284:29 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:287:19 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:305:19 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:309:28 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\screens\main_display_screen.dart:325:19 - avoid_redundant_argument_values
+   info - Unnecessary use of a block function body - lib\features\display\screens\main_display_screen.dart:458:33 - prefer_expression_function_bodies
+   info - Unnecessary use of a block function body - lib\features\display\screens\main_display_screen.dart:479:43 - prefer_expression_function_bodies
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\screens\main_display_screen.dart:524:9 - sort_constructors_first
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\screens\main_display_screen.dart:539:9 - sort_constructors_first
+warning - A value for optional parameter 'key' isn't ever given - lib\features\display\screens\main_display_screen.dart:540:11 - unused_element_parameter
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:541:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:542:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:543:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:544:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:545:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:546:19 - always_put_required_named_parameters_first
+warning - The value of the local variable 'crossAxisAlignment' isn't used - lib\features\display\screens\main_display_screen.dart:551:24 - unused_local_variable
+   info - Invalid use of 'default' member in a switch - lib\features\display\screens\main_display_screen.dart:560:7 - no_default_cases
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\screens\main_display_screen.dart:623:9 - sort_constructors_first
+warning - A value for optional parameter 'key' isn't ever given - lib\features\display\screens\main_display_screen.dart:624:11 - unused_element_parameter
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:625:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:626:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:627:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:628:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:630:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:631:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\screens\main_display_screen.dart:632:19 - always_put_required_named_parameters_first
+   info - Invalid use of 'default' member in a switch - lib\features\display\screens\main_display_screen.dart:649:7 - no_default_cases
+   info - Sort directive sections alphabetically - lib\features\display\widgets\countdown_timer.dart:4:1 - directives_ordering
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\widgets\countdown_timer.dart:10:9 - sort_constructors_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\countdown_timer.dart:12:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\countdown_timer.dart:13:19 - always_put_required_named_parameters_first
+   info - Unnecessary use of a block function body - lib\features\display\widgets\countdown_timer.dart:17:38 - prefer_expression_function_bodies
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\countdown_timer.dart:25:18 - avoid_redundant_argument_values
+   info - Unnecessary use of a 'double' literal - lib\features\display\widgets\countdown_timer.dart:36:30 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\features\display\widgets\countdown_timer.dart:66:38 - prefer_int_literals
+   info - Place 'dart:' imports before other imports - lib\features\display\widgets\current_time_widget.dart:4:1 - directives_ordering
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\widgets\current_time_widget.dart:11:9 - sort_constructors_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\current_time_widget.dart:13:19 - always_put_required_named_parameters_first
+   info - Unnecessary use of a 'double' literal - lib\features\display\widgets\current_time_widget.dart:69:32 - prefer_int_literals
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\widgets\current_time_widget.dart:72:52 - deprecated_member_use
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\current_time_widget.dart:74:29 - avoid_redundant_argument_values
+   info - Use the constant 'Offset.zero' rather than a constructor returning the same object - lib\features\display\widgets\current_time_widget.dart:74:29 - use_named_constants
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\widgets\current_time_widget.dart:77:52 - deprecated_member_use
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\current_time_widget.dart:79:29 - avoid_redundant_argument_values
+   info - Use the constant 'Offset.zero' rather than a constructor returning the same object - lib\features\display\widgets\current_time_widget.dart:79:29 - use_named_constants
+   info - Unnecessary use of a 'double' literal - lib\features\display\widgets\current_time_widget.dart:90:32 - prefer_int_literals
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\widgets\current_time_widget.dart:93:52 - deprecated_member_use
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\current_time_widget.dart:95:29 - avoid_redundant_argument_values
+   info - Use the constant 'Offset.zero' rather than a constructor returning the same object - lib\features\display\widgets\current_time_widget.dart:95:29 - use_named_constants
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\widgets\current_time_widget.dart:98:52 - deprecated_member_use
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\current_time_widget.dart:100:29 - avoid_redundant_argument_values
+   info - Use the constant 'Offset.zero' rather than a constructor returning the same object - lib\features\display\widgets\current_time_widget.dart:100:29 - use_named_constants
+   info - Unnecessary use of a 'double' literal - lib\features\display\widgets\current_time_widget.dart:113:30 - prefer_int_literals
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\widgets\current_time_widget.dart:116:50 - deprecated_member_use
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\current_time_widget.dart:118:27 - avoid_redundant_argument_values
+   info - Use the constant 'Offset.zero' rather than a constructor returning the same object - lib\features\display\widgets\current_time_widget.dart:118:27 - use_named_constants
+   info - Sort directive sections alphabetically - lib\features\display\widgets\hijri_date_widget.dart:4:1 - directives_ordering
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\widgets\hijri_date_widget.dart:10:9 - sort_constructors_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\hijri_date_widget.dart:12:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\hijri_date_widget.dart:13:19 - always_put_required_named_parameters_first
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\display\widgets\mosque_header.dart:28:34 - deprecated_member_use
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\widgets\prayer_icon.dart:10:9 - sort_constructors_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_icon.dart:12:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_icon.dart:13:19 - always_put_required_named_parameters_first
+   info - Use 'const' for final variables initialized to a constant value - lib\features\display\widgets\prayer_icon.dart:32:5 - prefer_const_declarations
+   info - Place 'dart:' imports before other imports - lib\features\display\widgets\prayer_time_row.dart:4:1 - directives_ordering
+warning - Unused import: 'dart:async' - lib\features\display\widgets\prayer_time_row.dart:4:8 - unused_import
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\widgets\prayer_time_row.dart:34:9 - sort_constructors_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:36:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:37:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:38:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:39:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:40:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:41:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:42:19 - always_put_required_named_parameters_first
+   info - Statement should be on a separate line - lib\features\display\widgets\prayer_time_row.dart:69:23 - always_put_control_body_on_new_line
+   info - Unnecessary duplication of receiver - lib\features\display\widgets\prayer_time_row.dart:77:9 - cascade_invocations
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\features\display\widgets\prayer_time_row.dart:87:9 - avoid_catches_without_on_clauses
+   info - Unnecessary type annotation on a local variable - lib\features\display\widgets\prayer_time_row.dart:102:11 - omit_local_variable_types
+   info - Unnecessary type annotation on a local variable - lib\features\display\widgets\prayer_time_row.dart:105:11 - omit_local_variable_types
+   info - Local variables should be final - lib\features\display\widgets\prayer_time_row.dart:153:5 - prefer_final_locals
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\prayer_time_row.dart:160:18 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\prayer_time_row.dart:164:29 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\prayer_time_row.dart:167:19 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\prayer_time_row.dart:178:19 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\prayer_time_row.dart:210:19 - avoid_redundant_argument_values
+   info - Use 'const' for final variables initialized to a constant value - lib\features\display\widgets\prayer_time_row.dart:229:13 - prefer_const_declarations
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\prayer_time_row.dart:246:26 - avoid_redundant_argument_values
+   info - The value of the argument is redundant because it matches the default value - lib\features\display\widgets\prayer_time_row.dart:247:24 - avoid_redundant_argument_values
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\display\widgets\prayer_time_row.dart:264:18 - use_decorated_box
+   info - Statement should be on a separate line - lib\features\display\widgets\prayer_time_row.dart:282:27 - always_put_control_body_on_new_line
+warning - The declaration '_PrayerTimeValue' isn't referenced - lib\features\display\widgets\prayer_time_row.dart:336:7 - unused_element
+   info - Constructor declarations should be before non-constructor declarations - lib\features\display\widgets\prayer_time_row.dart:344:9 - sort_constructors_first
+warning - A value for optional parameter 'key' isn't ever given - lib\features\display\widgets\prayer_time_row.dart:345:11 - unused_element_parameter
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:346:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:347:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:348:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:349:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:350:19 - always_put_required_named_parameters_first
+   info - Required named parameters should be before optional named parameters - lib\features\display\widgets\prayer_time_row.dart:351:19 - always_put_required_named_parameters_first
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\setup\screens\calculation_method_screen.dart:16:13 - use_decorated_box
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\calculation_method_screen.dart:22:43 - prefer_int_literals
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\setup\screens\calculation_method_screen.dart:121:69 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\setup\screens\calculation_method_screen.dart:192:92 - deprecated_member_use
+   info - Missing a required trailing comma - lib\features\setup\screens\calculation_method_screen.dart:203:58 - require_trailing_commas
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\calculation_method_screen.dart:242:46 - prefer_int_literals
+   info - Sort directive sections alphabetically - lib\features\setup\screens\iqama_setup_screen.dart:5:1 - directives_ordering
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\setup\screens\iqama_setup_screen.dart:16:13 - use_decorated_box
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\iqama_setup_screen.dart:22:43 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\iqama_setup_screen.dart:232:46 - prefer_int_literals
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\setup\screens\location_screen.dart:43:13 - use_decorated_box
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\location_screen.dart:49:43 - prefer_int_literals
+   info - Use 'const' with the constructor to improve performance - lib\features\setup\screens\location_screen.dart:203:41 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\setup\screens\location_screen.dart:234:41 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\setup\screens\location_screen.dart:258:52 - deprecated_member_use
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\location_screen.dart:298:46 - prefer_int_literals
+   info - Unnecessary use of a block function body - lib\features\setup\screens\location_screen.dart:314:39 - prefer_expression_function_bodies
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\features\setup\screens\location_screen.dart:338:7 - avoid_catches_without_on_clauses
+   info - The expression has no effect and can be removed - lib\features\setup\screens\location_screen.dart:340:57 - noop_primitive_operations
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\setup\screens\mosque_info_screen.dart:35:13 - use_decorated_box
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\mosque_info_screen.dart:41:43 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\mosque_info_screen.dart:170:46 - prefer_int_literals
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\setup\screens\preferences_screen.dart:22:13 - use_decorated_box
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\preferences_screen.dart:28:43 - prefer_int_literals
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\features\setup\screens\preferences_screen.dart:145:37 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\features\setup\screens\preferences_screen.dart:146:37 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\features\setup\screens\preferences_screen.dart:162:37 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\features\setup\screens\preferences_screen.dart:163:37 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\features\setup\screens\preferences_screen.dart:218:37 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\features\setup\screens\preferences_screen.dart:219:37 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\features\setup\screens\preferences_screen.dart:235:37 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\features\setup\screens\preferences_screen.dart:236:37 - deprecated_member_use
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\preferences_screen.dart:279:52 - prefer_int_literals
+   info - Missing an 'await' for the 'Future' computed by this expression - lib\features\setup\screens\preferences_screen.dart:306:21 - unawaited_futures
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\features\setup\screens\preferences_screen.dart:319:7 - avoid_catches_without_on_clauses
+   info - The expression has no effect and can be removed - lib\features\setup\screens\preferences_screen.dart:324:46 - noop_primitive_operations
+   info - Unnecessary use of a block function body - lib\features\setup\screens\welcome_screen.dart:11:53 - prefer_expression_function_bodies
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\features\setup\screens\welcome_screen.dart:13:13 - use_decorated_box
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\welcome_screen.dart:19:43 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\welcome_screen.dart:38:36 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\welcome_screen.dart:50:36 - prefer_int_literals
+   info - Unnecessary escape of ''' - lib\features\setup\screens\welcome_screen.dart:58:19 - avoid_escaping_inner_quotes
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\welcome_screen.dart:62:36 - prefer_int_literals
+   info - Unnecessary use of a 'double' literal - lib\features\setup\screens\welcome_screen.dart:115:40 - prefer_int_literals
+   info - Unnecessary use of a block function body - lib\features\setup\screens\welcome_screen.dart:128:41 - prefer_expression_function_bodies
+   info - Sort directive sections alphabetically - lib\features\setup\setup_controller.dart:2:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\features\setup\setup_controller.dart:5:1 - directives_ordering
+   info - Constructor declarations should be before non-constructor declarations - lib\features\setup\setup_controller.dart:17:3 - sort_constructors_first
+   info - Unnecessary use of a block function body - lib\features\setup\setup_controller.dart:37:6 - prefer_expression_function_bodies
+   info - Constructor declarations should be before non-constructor declarations - lib\features\setup\setup_controller.dart:54:3 - sort_constructors_first
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\features\setup\setup_controller.dart:128:7 - avoid_catches_without_on_clauses
+   info - Sort directive sections alphabetically - lib\main.dart:4:1 - directives_ordering
+   info - Place 'dart:' imports before other imports - lib\main.dart:7:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\main.dart:13:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\main.dart:14:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\main.dart:15:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\main.dart:18:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\main.dart:19:1 - directives_ordering
+   info - Sort directive sections alphabetically - lib\main.dart:20:1 - directives_ordering
+  error - Target of URI doesn't exist: 'core/services/ntp_sync_service.dart' - lib\main.dart:20:8 - uri_does_not_exist
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\main.dart:62:5 - avoid_catches_without_on_clauses
+   info - Invalid use of 'default' member in a switch - lib\main.dart:105:7 - no_default_cases
+  error - Undefined name 'ntpSyncServiceProvider' - lib\main.dart:113:15 - undefined_identifier
+   info - Catch clause should use 'on' to specify the type of exception being caught - lib\main.dart:202:7 - avoid_catches_without_on_clauses
+   info - Use 'DecoratedBox' rather than a 'Container' with only a 'Decoration' - lib\main.dart:214:15 - use_decorated_box
+   info - Sort directive sections alphabetically - test\widget_test.dart:10:1 - directives_ordering
+   info - Missing a newline at the end of the file - test\widget_test.dart:22:2 - eol_at_end_of_file
+
+flutter : 298 issues found. 
+(ran in 7.2s)
+At line:1 char:1
++ flutter analyze 
+--no-fatal-infos 
+--no-fatal-warnings > 
+analyze_cleanu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (298 iss  
+  ues found. (ran in 7.2s)   
+ :String) [], RemoteExcep    
+tion
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
